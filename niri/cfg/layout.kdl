@@ -1,0 +1,28 @@
+layout {
+    gaps 8 // Gap between windows
+    center-focused-column "never" // Don’t auto-center focused column
+
+    background-color "transparent" // <- needed for noctalia-shell to set wallpaper
+
+    default-column-width {
+        proportion 0.667
+    }
+
+    preset-column-widths {
+        proportion 0.8
+        proportion 1.0
+    }
+
+    struts
+
+    border {
+        // off
+        on
+        width 1
+    }
+
+    focus-ring {
+        on
+        width  1
+    }
+}
